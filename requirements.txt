@@ -1,0 +1,17 @@
+langgraph
+langchain-core
+langchain-google-genai
+langchain-text-splitters
+langchain-chroma
+chromadb
+sentence-transformers
+transformers
+pymupdf
+python-dotenv
+pyyaml
+pandas
+matplotlib
+ipykernel
+tzdata
+requests
+streamlit

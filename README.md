@@ -379,16 +379,7 @@ Across the two turns the agent used **both tools**, and the answer comes from th
 
 ---
 
-## Limitations
 
-- **Scope:** only the Activities guides and Tutorials are indexed, as the assignment specifies. Questions about the rest of the API (e.g. Gateway close codes) are correctly answered with "not covered".
-- **Similarity threshold:** 0.65 is calibrated on the sample questions. The gap between in-scope (≥ 0.68) and out-of-scope (~0.62) is small, so it is a hint to the LLM, not a hard filter.
-- **Exact names:** dense embeddings capture meaning, not exact identifiers (`COOKIE_SECRET`, `patchUrlMappings`). Section expansion compensates here; hybrid search (embeddings + BM25) would be the next step for a larger corpus.
-- **Free tier:** Gemini free models have per-minute limits and are sometimes overloaded; answers may come from different fallback models between runs.
-- **Memory:** `InMemorySaver` keeps conversations only while the notebook runs.
-- **Images:** CLIP cannot read small text, so Discord's dark settings screenshots look alike to it; image results depend on the text search finding the right section first.
-
----
 
 ## Tech stack and why
 
